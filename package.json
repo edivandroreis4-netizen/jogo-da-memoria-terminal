@@ -1,0 +1,28 @@
+{
+  "name": "jogo-da-memoria-terminal",
+  "version": "1.0.0",
+  "description": "Jogo da memória no terminal com emojis tecnológicos, desenvolvido em JavaScript e Node.js.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test",
+    "check": "npm test && npm audit --audit-level=high"
+  },
+  "keywords": [
+    "javascript",
+    "nodejs",
+    "jogo-da-memoria",
+    "terminal",
+    "emojis"
+  ],
+  "author": "Edivandro Lima",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "readline-sync": "file:vendor/readline-sync"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "readline-sync",
+  "version": "1.4.10",
+  "description": "Compatibilidade local mínima para leitura síncrona no terminal.",
+  "main": "index.js",
+  "license": "MIT"
+}
